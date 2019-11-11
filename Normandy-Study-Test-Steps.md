@@ -13,7 +13,7 @@ Each have the following prefs set/created:
 * `xpinstall.signatures.required ` : true
 * `devtools.chrome.enabled` : true
 * `extensions.legacy.enabled` : true
-* `xpinstall.signatures.dev-root` : true
+* `xpinstall.signatures.dev-root` : true _(ONLY REQUIRED FOR DEV-ONLY SIGNED XPI'S)_
 
 ## Run the following commands in the browser console:
 
